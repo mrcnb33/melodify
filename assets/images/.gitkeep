@@ -1,0 +1,4 @@
+# Assets Placeholder
+This directory contains app assets.
+Place font files (Outfit-*.ttf) in the fonts/ directory.
+The app will use system font fallback if custom fonts aren't present.
